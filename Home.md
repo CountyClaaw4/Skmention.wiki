@@ -1,5 +1,5 @@
 ## Welcome to the Skmention wiki!
 
-### ･[Feature](url)
-### ･[Setup Guide](url)
-### ･[Command & Permission](url)
+### ･[Feature](feature)
+### ･[Setup Guide](setup)
+### ･[Command & Permission](commands)
